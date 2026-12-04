@@ -126,13 +126,11 @@ Then submit the sitemap in Google Search Console and Bing Webmaster Tools.
 | Label | Destination |
 |---|---|
 | Discover your next market (cover) | `https://calendar.app.google/TS7tr275A8UCxBD6A` |
-| Find out how you could tackle India during DevCon Mumbai (about) | `https://form.typeform.com/to/qvrQfqQo` |
 | Ask us what your entry is missing (case study) | `https://calendar.app.google/TS7tr275A8UCxBD6A` |
 | Luma (events) | `https://luma.com/v0fimew1` |
 | Read more on our Event Intelligence capabilities | `/event-intelligence` |
 | Cook with us at DevCon 8 Mumbai 2026 | `https://form.typeform.com/to/qvrQfqQo` |
 | Get featured before your competitors do (magazine) | `https://t.me/Gurnamann` |
-| Find out how you could tackle India during DevCon Mumbai (FAQ 2) | `https://form.typeform.com/to/qvrQfqQo` |
 | Lemur Labs | `https://www.lemurlabs.net?utm_source=mandalanetwork&utm_medium=referral&utm_campaign=community_magazine` |
 | Article card 1 | `https://x.com/Bitcoin_Bee/status/2057023679683346862` |
 | Article card 2 | `https://www.linkedin.com/feed/update/urn:li:ugcPost:7488511325384527872/` |
