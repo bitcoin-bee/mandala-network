@@ -111,9 +111,12 @@ h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.015e
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("../img/hero-wash.jpg") center/100% 100% no-repeat;animation:glowUp 2.4s var(--ease) .1s both}
 .hero-grid{min-height:min(calc(100vh - 64px),880px);display:flex;align-items:flex-end}
 .hero-copy{display:flex;flex-direction:column;gap:22px;padding:140px 0 80px;max-width:880px;position:relative;z-index:2}
-.hero-copy .t-display{font-size:clamp(34px,3.75vw,56px);font-weight:500;line-height:1.06;letter-spacing:-.025em;max-width:14em;text-wrap:balance}
-.hero-copy .t-body{max-width:600px;font-size:15px;line-height:1.6;color:var(--pewter);text-wrap:pretty}
+.hero-copy .t-display{font-size:clamp(32px,3.35vw,50px);font-weight:500;line-height:1.06;letter-spacing:-.025em;max-width:14em;text-wrap:balance}
+.hero-copy .t-body{max-width:640px;font-size:clamp(16px,1.3vw,18px);line-height:1.6;color:var(--pewter);text-wrap:pretty}
 .hero-copy .actions{margin-top:8px}
+.hero-copy .btn{height:44px;padding:0 6px 0 20px;font-size:15px}
+.hero-copy .btn .dot{width:32px;height:32px}
+.hero-copy .btn svg{width:13px;height:13px}
 .hero-copy > *{animation:rise 1.4s var(--ease) both}
 .hero-copy > :nth-child(1){animation-delay:.35s}
 .hero-copy > :nth-child(2){animation-delay:.55s}
@@ -126,18 +129,18 @@ h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.015e
 }
 
 /* ---------- Partners (Stellar: heading over an even logo grid) ---------- */
-/* the partners: one compact band, the title on the left and the logos drifting beside it */
-.partners{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:56px;padding-top:34px;padding-bottom:34px;border-top:1px solid var(--line-dark)}
+/* the partners: one band, the title above and the logos drifting below it */
+.partners{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:28px;padding-top:44px;padding-bottom:48px;border-top:1px solid var(--line-dark)}
 .pb-title{margin:0;font:400 20px/1.2 var(--serif);color:var(--bone);white-space:nowrap}
 .logos-track{margin-top:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 90%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 90%,transparent 100%)}
 .logos{list-style:none;margin:0;padding:0;display:flex;align-items:center;width:max-content;animation:drift 60s linear infinite}
-.logos li{flex:none;display:flex;align-items:center;height:40px;padding:0 36px}
+.logos li{flex:none;display:flex;align-items:center;height:48px;padding:0 40px}
 .logos img{width:auto;opacity:.72;transition:opacity .24s var(--ease)}
 .logos li:hover img{opacity:1}
 .logos-track:hover .logos{animation-play-state:paused}
 @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 /* sized by visual weight, so no logo shouts louder than another */
-.lg-0g{height:25px}.lg-s{height:29px}.lg-starknet{height:18px}.lg-partouche{height:27px}.lg-istanbul{height:27px}.lg-signal{height:25px}.lg-lemur{height:13px}
+.lg-0g{height:31px}.lg-s{height:36px}.lg-starknet{height:23px}.lg-partouche{height:34px}.lg-istanbul{height:34px}.lg-signal{height:31px}.lg-lemur{height:16px}
 @media (max-width:700px){.partners{grid-template-columns:1fr;gap:18px;padding-top:28px;padding-bottom:28px}.logos-track{margin-top:0}.logos{animation-duration:45s}.logos li{padding:0 28px}.logos img{transform:scale(.86)}}
 @media (prefers-reduced-motion:reduce){.logos-track{-webkit-mask-image:none;mask-image:none}.logos{animation:none;width:auto;flex-wrap:wrap;gap:24px 0}.logos li[aria-hidden]{display:none}}
 
