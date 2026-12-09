@@ -130,17 +130,17 @@ h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.015e
 
 /* ---------- Partners (Stellar: heading over an even logo grid) ---------- */
 /* the partners: one band, the title above and the logos drifting below it */
-.partners{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:28px;padding-top:44px;padding-bottom:48px;border-top:1px solid var(--line-dark)}
-.pb-title{margin:0;font:400 20px/1.2 var(--serif);color:var(--bone);white-space:nowrap}
+.partners{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:36px;padding-top:64px;padding-bottom:72px;border-top:1px solid var(--line-dark)}
+.pb-title{margin:0;font:400 clamp(22px,1.9vw,26px)/1.2 var(--serif);color:var(--bone);white-space:nowrap}
 .logos-track{margin-top:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 90%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 90%,transparent 100%)}
 .logos{list-style:none;margin:0;padding:0;display:flex;align-items:center;width:max-content;animation:drift 60s linear infinite}
-.logos li{flex:none;display:flex;align-items:center;height:48px;padding:0 40px}
+.logos li{flex:none;display:flex;align-items:center;height:58px;padding:0 48px}
 .logos img{width:auto;opacity:.72;transition:opacity .24s var(--ease)}
 .logos li:hover img{opacity:1}
 .logos-track:hover .logos{animation-play-state:paused}
 @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 /* sized by visual weight, so no logo shouts louder than another */
-.lg-0g{height:31px}.lg-s{height:36px}.lg-starknet{height:23px}.lg-partouche{height:34px}.lg-istanbul{height:34px}.lg-signal{height:31px}.lg-lemur{height:16px}
+.lg-0g{height:37px}.lg-s{height:43px}.lg-starknet{height:28px}.lg-partouche{height:41px}.lg-istanbul{height:41px}.lg-signal{height:37px}.lg-lemur{height:19px}
 @media (max-width:700px){.partners{grid-template-columns:1fr;gap:18px;padding-top:28px;padding-bottom:28px}.logos-track{margin-top:0}.logos{animation-duration:45s}.logos li{padding:0 28px}.logos img{transform:scale(.86)}}
 @media (prefers-reduced-motion:reduce){.logos-track{-webkit-mask-image:none;mask-image:none}.logos{animation:none;width:auto;flex-wrap:wrap;gap:24px 0}.logos li[aria-hidden]{display:none}}
 
