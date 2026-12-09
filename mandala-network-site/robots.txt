@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mandalanetwork.xyz/sitemap.xml
+Sitemap: https://www.mandalanetwork.xyz/sitemap.xml
