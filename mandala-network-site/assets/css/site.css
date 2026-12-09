@@ -111,7 +111,8 @@ h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.015e
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("../img/hero-wash.jpg") center/100% 100% no-repeat;animation:glowUp 2.4s var(--ease) .1s both}
 .hero-grid{min-height:min(calc(100vh - 64px),880px);display:flex;align-items:flex-end}
 .hero-copy{display:flex;flex-direction:column;gap:22px;padding:140px 0 80px;max-width:880px;position:relative;z-index:2}
-.hero-copy .t-display{font-size:clamp(32px,3.35vw,50px);font-weight:400;line-height:1.06;letter-spacing:-.025em;max-width:14em;text-wrap:balance}
+.hero-copy .t-display{font-size:clamp(32px,3.35vw,50px);font-weight:400;line-height:1.06;letter-spacing:-.025em;max-width:16em;text-wrap:balance}
+@media (max-width:900px){.hero-copy .hbr{display:none}.hero-copy .t-display{max-width:14em}}
 .hero-copy .t-body{max-width:620px;font-size:clamp(15px,1.15vw,16.5px);line-height:1.6;color:var(--pewter);text-wrap:pretty}
 .hero-copy .actions{margin-top:8px}
 .hero-copy .btn{height:44px;padding:0 6px 0 20px;font-size:15px}
