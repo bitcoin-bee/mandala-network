@@ -191,6 +191,7 @@ h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.015e
 .section{padding:var(--section) 0}
 .section-head{max-width:680px;margin-bottom:clamp(40px,4vw,56px)}
 .section-head .t-body{margin-top:16px;max-width:560px}
+#market-access .section-head{max-width:820px}
 
 /* ---------- Capabilities (Stellar rows) ---------- */
 .cap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
