@@ -235,7 +235,7 @@ h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;letter-spacing:-.015e
 .photo-note{position:absolute;left:28px;bottom:24px;font-size:13px;color:var(--pewter)}
 /* editorial line */
 .editorial{margin-top:clamp(72px,7vw,104px);padding-top:44px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px 64px}
-.ed-copy{display:flex;flex-direction:column;gap:16px;max-width:460px}
+.ed-copy{display:flex;flex-direction:column;gap:16px;max-width:600px}
 .ed-copy .t-body{font-size:15px}
 .ed-quote{margin:0}
 .ed-quote p{margin:0}
